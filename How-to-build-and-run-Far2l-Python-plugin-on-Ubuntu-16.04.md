@@ -1,6 +1,6 @@
 ### How to build and run Far2l Python plugin on Ubuntu 16.04
 
-1. You should update cmake and gcc to build current versions of Far2l/Far2m on Ubuntu 16.04.
+1. You should update cmake and gcc to build current versions of Far2l/Far2m on Ubuntu 16.04 (tested on Far2l [85f4bbe](https://github.com/elfmz/far2l/commit/85f4bbe2fd931abddb009f95e7cfc15b62f5d6ed) and Far2m [9ff14a5](https://github.com/shmuz/far2m/commit/9ff14a5ea6b8197018a46a6367f50d19e8446768)).
 
 [cmake](https://snapcraft.io/install/cmake/ubuntu):
 ```
